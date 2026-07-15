@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-text-splitters
+faiss-cpu
+google-generativeai
+python-dotenv
+beautifulsoup4
+lxml
+pypdf
+requests
